@@ -11,13 +11,6 @@ from sklearn.linear_model import LinearRegression
 from sklearn.impute import SimpleImputer
 from sklearn.metrics import mean_absolute_error, mean_squared_error
 
-
-
-
-
-
-
-
 # ===================== ЗАГРУЗКА И ПЕРВИЧНАЯ ОЧИСТКА ДАННЫХ =====================
 
 # Загрузка исходного датасета
